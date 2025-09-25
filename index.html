@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MyStore | Home</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <style>
+      body {
+        background-color: #f8f9fa;  
+      }
+      .hero-section {
+        background: linear-gradient(to bottom, #f0f2f5, #e9ecef);
+      }
+    </style>
+  </head>
+  <body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="index.html">MyStore</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="products.html">Shop</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Contact</a>
+            </li>
+          </ul>
+          <form class="d-flex me-2">
+            <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+            <button class="btn btn-outline-light" type="submit">Search</button>
+          </form>
+          <div class="d-flex">
+            <a href="cart.html" class="btn btn-primary position-relative">
+              <i class="fas fa-shopping-cart"></i>
+              <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                2
+                <span class="visually-hidden">cart items</span>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <div id="heroCarousel" class="carousel slide hero-section" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=2940&auto=format&fit=crop" class="d-block w-100" style="max-height: 600px; object-fit: cover;" alt="New Running Shoes">
+          <div class="carousel-caption d-none d-md-block">
+            <h1 class="display-3 fw-bold">Step Up Your Game</h1>
+            <p class="lead">Discover our new collection of athletic footwear.</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=2940&auto=format&fit=crop" class="d-block w-100" style="max-height: 600px; object-fit: cover;" alt="Laptop Collection">
+          <div class="carousel-caption d-none d-md-block">
+            <h1 class="display-3 fw-bold">Powerful Tech for Powerful Minds</h1>
+            <p class="lead">Get a high-performance laptop today.</p>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+
+    <div class="container my-5">
+      <h2 class="text-center mb-5 display-5 fw-bold">Top Picks</h2>
+      <div class="row row-cols-1 row-cols-md-4 g-4">
+        <div class="col">
+          <div class="card h-100 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=400&auto=format&fit=crop" height="200px" class="card-img-top" alt="Running Shoes">
+            <div class="card-body">
+              <h5 class="card-title text-truncate">Men's Performance Running Shoes</h5>
+              <p class="card-text text-success fw-bold fs-5">$110.00</p>
+              <a href="product-details.html" class="btn btn-primary w-100">View Details</a>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=2940&auto=format&fit=crop" height="200px" class="card-img-top" alt="Laptop">
+            <div class="card-body">
+              <h5 class="card-title text-truncate">Ultra-Slim Laptop 14"</h5>
+              <p class="card-text text-success fw-bold fs-5">$1,299.99</p>
+              <a href="product-details.html" class="btn btn-primary w-100">View Details</a>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100 shadow-sm">
+            <img src="https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_600,h_600/global/406513/02/sv01/fnd/IND/fmt/png/Inhale-Casual-Sneakers" height="200px" class="card-img-top" alt="Casual Sneakers">
+            <div class="card-body">
+              <h5 class="card-title text-truncate">Classic Casual Sneakers</h5>
+              <p class="card-text text-success fw-bold fs-5">$65.00</p>
+              <a href="product-details.html" class="btn btn-primary w-100">View Details</a>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100 shadow-sm">
+            <img src="https://tse1.mm.bing.net/th/id/OIP.wDrezUSDM1mA8KhZJLxSkQHaHa?w=269&h=202&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" height="200px" class="card-img-top" alt="Wireless Headphones">
+            <div class="card-body">
+              <h5 class="card-title text-truncate">Pro Wireless Headphones</h5>
+              <p class="card-text text-success fw-bold fs-5">$199.99</p>
+              <a href="product-details.html" class="btn btn-primary w-100">View Details</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+      <div class="container">
+        <p class="mb-2">&copy; 2025 MyStore. All Rights Reserved.</p>
+        <div>
+          <a href="#" class="text-white mx-2"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="text-white mx-2"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="text-white mx-2"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

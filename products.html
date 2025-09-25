@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MyStore | Shop</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <style>
+      body {
+        background-color: #f8f9fa; /* Light gray background */
+      }
+    </style>
+  </head>
+  <body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="index.html">MyStore</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="products.html">Shop</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Contact</a>
+            </li>
+          </ul>
+          <form class="d-flex me-2">
+            <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+            <button class="btn btn-outline-light" type="submit">Search</button>
+          </form>
+          <div class="d-flex">
+            <a href="cart.html" class="btn btn-primary position-relative">
+              <i class="fas fa-shopping-cart"></i>
+              <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                2
+                <span class="visually-hidden">cart items</span>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container my-5">
+      <div class="row">
+        <div class="col-md-3">
+          <h5>Filters</h5>
+          <div class="accordion" id="filterAccordion">
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="headingOne">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                  Price
+                </button>
+              </h2>
+              <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#filterAccordion">
+                <div class="accordion-body">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" value="" id="price1">
+                    <label class="form-check-label" for="price1">
+                      $0 - $50
+                    </label>
+                  </div>
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" value="" id="price2">
+                    <label class="form-check-label" for="price2">
+                      $51 - $100
+                    </label>
+                  </div>
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" value="" id="price3">
+                    <label class="form-check-label" for="price3">
+                      $101 - $200
+                    </label>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="headingTwo">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                  Category
+                </button>
+              </h2>
+              <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#filterAccordion">
+                <div class="accordion-body">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" value="" id="category1">
+                    <label class="form-check-label" for="category1">
+                      Electronics
+                    </label>
+                  </div>
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" value="" id="category2">
+                    <label class="form-check-label" for="category2">
+                      Apparel
+                    </label>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-9">
+          <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-4">
+            <div class="col">
+              <div class="card h-100 shadow-sm">
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=400&auto=format&fit=crop" class="card-img-top" alt="Running Shoes">
+                <div class="card-body">
+                  <h5 class="card-title text-truncate">Men's Performance Running Shoes</h5>
+                  <p class="card-text text-success fw-bold fs-5">$110.00</p>
+                  <a href="product-details.html" class="btn btn-primary w-100">View Details</a>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card h-100 shadow-sm">
+                <img src="https://images.unsplash.com/photo-1593642702749-bf233630f340?q=80&w=400&auto=format&fit=crop" class="card-img-top" alt="Laptop">
+                <div class="card-body">
+                  <h5 class="card-title text-truncate">Ultra-Slim Laptop 14"</h5>
+                  <p class="card-text text-success fw-bold fs-5">$1,299.99</p>
+                  <a href="product-details.html" class="btn btn-primary w-100">View Details</a>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card h-100 shadow-sm">
+                <img src="https://images.unsplash.com/photo-1549298916-b1834241e3d3?q=80&w=400&auto=format&fit=crop" class="card-img-top" alt="Casual Sneakers">
+                <div class="card-body">
+                  <h5 class="card-title text-truncate">Classic Casual Sneakers</h5>
+                  <p class="card-text text-success fw-bold fs-5">$65.00</p>
+                  <a href="product-details.html" class="btn btn-primary w-100">View Details</a>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card h-100 shadow-sm">
+                <img src="https://images.unsplash.com/photo-1598063071850-95193910543e?q=80&w=400&auto=format&fit=crop" class="card-img-top" alt="Wireless Headphones">
+                <div class="card-body">
+                  <h5 class="card-title text-truncate">Pro Wireless Headphones</h5>
+                  <p class="card-text text-success fw-bold fs-5">$199.99</p>
+                  <a href="product-details.html" class="btn btn-primary w-100">View Details</a>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+                <div class="card h-100 shadow-sm">
+                  <img src="https://images.unsplash.com/photo-1560769629-975ec1f4e64f?q=80&w=400&auto=format&fit=crop" class="card-img-top" alt="Leather Jacket">
+                  <div class="card-body">
+                    <h5 class="card-title text-truncate">Premium Leather Jacket</h5>
+                    <p class="card-text text-success fw-bold fs-5">$250.00</p>
+                    <a href="product-details.html" class="btn btn-primary w-100">View Details</a>
+                  </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100 shadow-sm">
+                  <img src="https://images.unsplash.com/photo-1591882035345-31f7962804c3?q=80&w=400&auto=format&fit=crop" class="card-img-top" alt="Smartwatch">
+                  <div class="card-body">
+                    <h5 class="card-title text-truncate">Fitness Smartwatch</h5>
+                    <p class="card-text text-success fw-bold fs-5">$150.00</p>
+                    <a href="product-details.html" class="btn btn-primary w-100">View Details</a>
+                  </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100 shadow-sm">
+                  <img src="https://images.unsplash.com/photo-1550974866-993d04343e06?q=80&w=400&auto=format&fit=crop" class="card-img-top" alt="Backpack">
+                  <div class="card-body">
+                    <h5 class="card-title text-truncate">Water-resistant Backpack</h5>
+                    <p class="card-text text-success fw-bold fs-5">$85.00</p>
+                    <a href="product-details.html" class="btn btn-primary w-100">View Details</a>
+                  </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100 shadow-sm">
+                  <img src="https://images.unsplash.com/photo-1571771146313-911b3b2462e0?q=80&w=400&auto=format&fit=crop" class="card-img-top" alt="Sunglasses">
+                  <div class="card-body">
+                    <h5 class="card-title text-truncate">Designer Sunglasses</h5>
+                    <p class="card-text text-success fw-bold fs-5">$55.00</p>
+                    <a href="product-details.html" class="btn btn-primary w-100">View Details</a>
+                  </div>
+                </div>
+            </div>
+          </div>
+          <nav aria-label="Page navigation">
+            <ul class="pagination justify-content-center mt-4">
+              <li class="page-item disabled">
+                <a class="page-link" href="#" tabindex="-1" aria-disabled="true">Previous</a>
+              </li>
+              <li class="page-item active"><a class="page-link" href="#">1</a></li>
+              <li class="page-item"><a class="page-link" href="#">2</a></li>
+              <li class="page-item"><a class="page-link" href="#">3</a></li>
+              <li class="page-item">
+                <a class="page-link" href="#">Next</a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </div>
+
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+      <div class="container">
+        <p class="mb-2">&copy; 2023 MyStore. All Rights Reserved.</p>
+        <div>
+          <a href="#" class="text-white mx-2"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="text-white mx-2"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="text-white mx-2"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
